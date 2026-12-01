@@ -1,0 +1,33 @@
+# SA-5 — status.altcommerce.ai with Upptime (founder 2026-10-27): this file is the `.upptimerc.yml` of the separate
+# public repo `altcommerce-status` (made from the upptime/upptime template; steps in README.md). Only public health
+# addresses go here — no secrets, no store data. Checks run every 5 minutes on GitHub Actions (free on a public repo).
+owner: getkernai
+repo: altcommerce-status
+
+sites:
+  - name: API
+    url: https://app.altcommerce.ai/health/ready # the runtime, its database included (and the chat widget it serves)
+  - name: Panel
+    url: https://panel.altcommerce.ai/api/health
+  - name: Inbox
+    url: https://chat.altcommerce.ai/api # Chatwoot
+
+status-website:
+  cname: status.altcommerce.ai
+  name: altcommerce status
+  introTitle: "altcommerce status"
+  introMessage: "Live status of the altcommerce API, panel and inbox. Checked every 5 minutes."
+  navbar:
+    - title: Status
+      href: /
+    - title: altcommerce.ai
+      href: https://altcommerce.ai
+
+workflowSchedule:
+  uptime: "*/5 * * * *"
+  responseTime: "0 23 * * *"
+  graphs: "0 0 * * *"
+  summary: "0 0 * * *"
+  staticSite: "0 1 * * *"
+  updateTemplate: "0 0 * * 0"
+  updates: "0 3 * * *"
