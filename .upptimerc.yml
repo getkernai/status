@@ -1,18 +1,32 @@
 # SA-5 — status.getkernai.com with Upptime (founder 2026-10-27): this file is the `.upptimerc.yml` of the separate
 # public repo `getkernai/status` (made from the upptime/upptime template; steps in README.md). Only public health
 # addresses go here — no secrets, no store data. Checks run every 5 minutes on GitHub Actions (free on a public repo).
-# The checked hosts are still *.altcommerce.ai because that is where prod runs today; the getkernai.com rename roadmap
-# moves them (memory: isim-degisikligi-getkernai) — the page's own name and domain are already the new ones.
+# PS-1 (2026-12-09): the checks follow the getkernai.com hosts (deploy/k8s ingresses). The three "(old)" entries keep
+# watching *.altcommerce.ai until the rename's last phase removes those hosts; then they are deleted here.
 owner: getkernai
 repo: status
 
 sites:
   - name: API
-    url: https://app.altcommerce.ai/health/ready # the runtime, its database included (and the chat widget it serves)
+    url: https://app.getkernai.com/health/ready # the runtime, its database included (and the chat widget it serves)
   - name: Panel
-    url: https://panel.altcommerce.ai/api/health
+    url: https://platform.getkernai.com/api/health
   - name: Inbox
-    url: https://chat.altcommerce.ai/api # Chatwoot
+    url: https://chat.getkernai.com/api # Chatwoot
+  - name: Website
+    url: https://getkernai.com
+  - name: Website contact API
+    url: https://getkernai.com/api/contact # POST only: a GET answers 405 (functions/_lib/contact-handler.ts)
+    expectedStatusCodes:
+      - 405
+  - name: Dev API
+    url: https://app.dev.getkernai.com/health/ready
+  - name: API (old)
+    url: https://app.altcommerce.ai/health/ready
+  - name: Panel (old)
+    url: https://panel.altcommerce.ai/api/health
+  - name: Inbox (old)
+    url: https://chat.altcommerce.ai/api
 
 status-website:
   cname: status.getkernai.com
