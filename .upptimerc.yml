@@ -12,7 +12,7 @@ sites:
   - name: Panel
     url: https://platform.getkernai.com/api/health
   - name: Inbox
-    url: https://chat.getkernai.com/api # Chatwoot
+    url: https://chat.getkernai.com/app/login
   - name: Website
     url: https://getkernai.com
   - name: Website contact API
@@ -26,7 +26,7 @@ sites:
   - name: Panel (old)
     url: https://panel.altcommerce.ai/api/health
   - name: Inbox (old)
-    url: https://chat.altcommerce.ai/api
+    url: https://chat.altcommerce.ai/app/login
 
 status-website:
   cname: status.getkernai.com
